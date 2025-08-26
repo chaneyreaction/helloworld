@@ -1,0 +1,8 @@
+{
+  "name": "helloworld",
+  "version": "1.0.0",
+  "description": "Gross to net modeling front-end example",
+  "scripts": {
+    "test": "node tests/grossToNet.test.js"
+  }
+}
