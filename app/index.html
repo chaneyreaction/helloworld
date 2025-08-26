@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Gross to Net Modeling - GLP1</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: auto; }
+    label { display: block; margin-top: 1em; }
+  </style>
+</head>
+<body>
+  <h1>Gross-to-Net Modeler</h1>
+  <p>Simple tool for value and access teams to experiment with gross-to-net calculations.</p>
+  <label>Gross Price: <input id="gross-price" type="number" /></label>
+  <label>Discount (%): <input id="discount" type="number" /></label>
+  <label>Competitor Discount (%): <input id="competitor" type="number" /></label>
+  <button id="compute">Compute</button>
+  <h2>Results</h2>
+  <p>Net Price: <span id="net"></span></p>
+  <p>Game Theory Recommendation: <span id="recommendation"></span></p>
+
+  <script src="grossToNet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
